@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research - Ilkim Aydar</title>
+<meta name="description" content="Research of Ilkim Aydar: light-based attacks on camera perception in autonomous vehicles, and compact transformers for hyperspectral image classification.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="research.html" aria-current="page">Research</a>
+<a href="publications.html">Publications</a>
+<a href="projects.html">Projects</a>
+<a href="cv.html">CV</a>
+</nav>
+
+<main>
+<h1>Research</h1>
+
+<p>I work on small machine learning models for perception. Interests: efficient transformers, hyperspectral image classification, security of camera-based perception, uncertainty and abstention. I have two lines of work at the moment.</p>
+
+<h2>Light-based attacks on camera perception</h2>
+<p class="when">University of the District of Columbia, September 2026 to present</p>
+
+<p>Physical attacks, including reflected or projected light, can make a camera-based detector miss, mislabel or invent objects. This project asks whether cheap, explainable consistency checks placed around an unchanged detector can flag such attacks, including at night and in poor visibility, without slowing the vehicle's perception.</p>
+
+<p>The work has three parts:</p>
+<ul>
+<li>a mapping study that pairs published light attacks with their defenses and with benign look-alikes;</li>
+<li>a light-cue guard that can abstain when it cannot tell an attack from a look-alike;</li>
+<li>a perception-level simulation of a restrict-only supervisor that caps speed, holds braking and asks the driver to take over when an alarm cannot be trusted.</li>
+</ul>
+
+<p class="note">Status: work in progress. Results so far come from simulation under stated assumptions. Nothing has been tested on real vehicles, and nothing here is peer reviewed. The code and literature catalogs are in a public repository on my <a href="https://github.com/ILKIMAYDAR">GitHub profile</a>.</p>
+
+<h2>Compact transformers for hyperspectral images</h2>
+<p class="when">Published October 2026</p>
+
+<p>A hyperspectral image records many narrow spectral bands for every pixel. In my paper, PCA compresses the spectrum, a linear layer embeds it, and a transformer encoder with one block and four attention heads classifies each pixel from its 15 by 15 neighborhood. Self-attention over the neighborhood does not depend on pixel order. The model has fewer than 10,000 trainable parameters.</p>
+
+<p>Overall accuracy is 96.85% on Indian Pines, 98.86% on Salinas and 99.17% on Pavia University. These results use the standard random pixel-wise protocol. The paper notes that spatially adjacent training and test pixels can share local context, which is a recognized risk of leakage.</p>
+
+<p><a href="publications.html">Paper details</a></p>
+</main>
+
+<footer>
+<p>Last updated December 2026.</p>
+</footer>
+
+</div>
+</body>
+</html>
