@@ -210,6 +210,107 @@ a:focus-visible {
   padding-top: 0.05rem;
 }
 
+.areas {
+  margin: 0 0 1rem;
+}
+
+.areas dt {
+  font-weight: 600;
+}
+
+.areas dd {
+  margin: 0 0 0.8rem;
+}
+
+/* Process steps, tables, citation */
+
+.flow {
+  display: flex;
+  list-style: none;
+  margin: 1.4rem 0 1.6rem;
+  padding: 0;
+  gap: 1.5rem;
+}
+
+.flow li {
+  position: relative;
+  flex: 1 1 0;
+  margin: 0;
+  padding-top: 0.5rem;
+  border-top: 2px solid var(--accent);
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.flow li + li::before {
+  content: "\203A" / "";
+  position: absolute;
+  left: -1.05rem;
+  top: -0.85rem;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.flow strong,
+.flow span {
+  display: block;
+}
+
+.flow span {
+  color: var(--muted);
+}
+
+.scroll {
+  overflow-x: auto;
+  margin: 0 0 1.2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+caption {
+  text-align: left;
+  color: var(--muted);
+  font-size: 0.93rem;
+  padding-bottom: 0.4rem;
+}
+
+th,
+td {
+  text-align: right;
+  font-weight: 400;
+  padding: 0.35rem 0 0.35rem 0.8rem;
+  border-bottom: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+
+th:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+
+thead th {
+  font-weight: 600;
+  border-bottom: 1px solid var(--accent-line);
+}
+
+summary {
+  color: var(--accent);
+  cursor: pointer;
+}
+
+pre {
+  overflow-x: auto;
+  margin: 0.5rem 0 0;
+  padding: 0.7rem 0.95rem;
+  background: var(--accent-soft);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
 /* Entries, notes, CV rows */
 
 .entry {
@@ -315,6 +416,10 @@ footer p {
   .row > .when { margin: 0 0 0.25rem; }
   .news li { display: block; margin: 0 0 0.75rem; }
   .news .date { display: block; }
+  .flow { display: block; }
+  .flow li { border-top: 0; border-left: 2px solid var(--accent); padding: 0 0 0.7rem 0.8rem; }
+  .flow li:last-child { padding-bottom: 0; }
+  .flow li + li::before { content: none; }
 }
 
 @media print {
@@ -326,4 +431,14 @@ footer p {
   h2 { color: inherit; }
   .callout { background: none; }
   .page { max-width: none; padding: 0; }
+  html { font-size: 9.5pt; }
+  body { font-size: 1rem; line-height: 1.4; }
+  h2 { margin: 1.1rem 0 0.4rem; break-after: avoid; }
+  p { margin-bottom: 0.4rem; }
+  li { margin-bottom: 0.15rem; }
+  .top { margin-bottom: 1rem; padding-top: 0; }
+  .row { display: grid; margin-bottom: 0.8rem; break-inside: avoid; }
+  .row > .when { margin: 0; }
+  footer { display: none; }
+  @page { margin: 16mm; }
 }

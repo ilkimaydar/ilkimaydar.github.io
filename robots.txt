@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilkimaydar.github.io/sitemap.xml

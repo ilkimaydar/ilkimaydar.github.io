@@ -3,12 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
 <title>Ilkim Aydar</title>
 <meta name="description" content="Ilkim Aydar, Ph.D. student in Computer Science and Engineering at the University of the District of Columbia. Research on compact models for perception.">
+<link rel="canonical" href="https://ilkimaydar.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ilkim Aydar">
+<meta property="og:title" content="Ilkim Aydar">
+<meta property="og:description" content="Ilkim Aydar, Ph.D. student in Computer Science and Engineering at the University of the District of Columbia. Research on compact models for perception.">
+<meta property="og:url" content="https://ilkimaydar.github.io/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Ilkim Aydar",
+ "url": "https://ilkimaydar.github.io/",
+ "jobTitle": "Ph.D. student in Computer Science and Engineering",
+ "affiliation": {
+  "@type": "CollegeOrUniversity",
+  "name": "University of the District of Columbia"
+ },
+ "alumniOf": [
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "Monroe University"
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "Yildiz Technical University"
+  }
+ ],
+ "knowsAbout": [
+  "Machine learning",
+  "Hyperspectral image classification",
+  "Transformers",
+  "Security of camera perception",
+  "Uncertainty and abstention"
+ ],
+ "sameAs": [
+  "https://github.com/ILKIMAYDAR",
+  "https://scholar.google.com/citations?user=sxnTHDUAAAAJ",
+  "https://www.researchgate.net/profile/Ilkim-Aydar",
+  "https://www.linkedin.com/in/ilkimaydar/",
+  "https://huggingface.co/ilkimaydar"
+ ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231d4f91'/%3E%3Ctext x='16' y='22.5' font-family='Arial,sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EIA%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="is-home">
 <a class="skip" href="#main">Skip to content</a>
@@ -40,9 +86,20 @@
 
 <p>I am a Ph.D. student at the University of the District of Columbia (UDC). I also work there as a research assistant and as a graduate teaching assistant in the Department of Computer Science and Information Technology.</p>
 
-<p>My research is on compact machine learning models for perception. I have worked on a small transformer for hyperspectral image classification. I now study light-based attacks on camera perception in autonomous vehicles, and how a detector can tell such attacks from harmless look-alikes such as glare, or say that it cannot tell. More on the <a href="research.html">research page</a>.</p>
+<p>I build small machine learning models for perception and test whether their results can be trusted. My work covers hyperspectral images, cameras on autonomous vehicles, and ranking of rare diseases from patient phenotypes. The common question is what a model should do when the data are scarce, shifted or under attack, including when it should say that it cannot tell.</p>
 
 <p>Before the Ph.D. I completed an M.S. in Data Science at Monroe University and a B.S. in Electronics and Communication Engineering at Yildiz Technical University in Istanbul. I also worked as a data engineer.</p>
+
+<h2>Research areas</h2>
+
+<dl class="areas">
+<dt><a href="research.html#hyperspectral">Hyperspectral imaging</a></dt>
+<dd>Compact transformers that classify each pixel from its spectrum and its neighborhood.</dd>
+<dt><a href="research.html#camera">Security of camera perception</a></dt>
+<dd>Light-based attacks on autonomous vehicles, and how to tell them from glare and reflections.</dd>
+<dt><a href="research.html#rare-disease">Rare disease ranking</a></dt>
+<dd>Candidate diseases and genes from phenotype terms, with a stated confidence.</dd>
+</dl>
 
 <h2>Selected work</h2>
 
@@ -51,19 +108,21 @@
 <h3>Transformer-Based Hyperspectral Image Classification with Spectral Embedding and Permutation-Invariant Neighborhood-Set Attention</h3>
 <p>Ilkim Aydar et al.</p>
 <p class="venue">16th International Conference on Information Science and Technology (ICIST 2026), Coimbra, Portugal. IEEE.</p>
+<p>One encoder block, four attention heads and fewer than 10,000 trainable parameters, tested on three public scenes.</p>
 <p><a href="https://ieeexplore.ieee.org/iel8/11727643/11727667/11727820.pdf">pdf</a> / <a href="publications.html">details</a></p>
 </div>
 
 <div class="entry">
 <p class="kind kind-project">Project</p>
 <h3>Genoarch</h3>
-<p>Ranks candidate diseases and genes from patient phenotype terms and reports how confident the ranking is. Research use only.</p>
+<p>Ranks candidate diseases and genes from patient phenotype terms and reports how confident the ranking is. Open source, and runs in the browser. Research use only.</p>
 <p><a href="https://ilkimaydar.github.io/genoarch/">website</a> / <a href="https://github.com/ILKIMAYDAR/genoarch">code</a> / <a href="https://huggingface.co/spaces/ilkimaydar/genoarch">Hugging Face Space</a></p>
 </div>
 
 <h2>News</h2>
 
 <ul class="news">
+<li><span class="date">Nov 2026</span><span>Two papers accepted at IEEE ICICIP 2027. <a href="publications.html">Titles</a></span></li>
 <li><span class="date">Oct 2026</span><span>Presented my paper at ICIST 2026.</span></li>
 <li><span class="date">Oct 2026</span><span>Co-chaired session S10, AI Applications II, at ICIST 2026.</span></li>
 <li><span class="date">Sep 2026</span><span>Started as a research assistant on light-based attacks on camera perception, and as a graduate teaching assistant for Java and C++ courses.</span></li>
