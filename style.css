@@ -210,6 +210,14 @@ a:focus-visible {
   padding-top: 0.05rem;
 }
 
+.wip li {
+  margin-bottom: 0.7rem;
+}
+
+.wip strong {
+  font-weight: 600;
+}
+
 .areas {
   margin: 0 0 1rem;
 }
