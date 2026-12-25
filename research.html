@@ -16,10 +16,10 @@
 <meta property="og:description" content="Research of Ilkim Aydar: light-based attacks on camera perception in autonomous vehicles, and compact transformers for hyperspectral image classification.">
 <meta property="og:url" content="https://ilkimaydar.github.io/research.html">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2311695f'/%3E%3Ctext x='16' y='22.5' font-family='Arial,sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EIA%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2324292e'/%3E%3Ctext x='16' y='22.5' font-family='Arial,sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EIA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
-<body class="is-research">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="page">
 
@@ -37,18 +37,19 @@
 <main id="main">
 <h1>Research</h1>
 
-<p>I work on small machine learning models for perception, and on evaluation that says honestly how far their results can be trusted. Interests: efficient transformers, hyperspectral imaging with few labels, security of camera-based perception, indexing and retrieval of high-dimensional and time-dependent data, uncertainty and abstention.</p>
+<p>My research is on small machine learning models for perception and how they are evaluated. Topics: efficient transformers, hyperspectral imaging with few labels, security of camera-based perception, data indexing and retrieval, uncertainty and abstention.</p>
 
 <h2 id="camera">Light-based attacks on camera perception</h2>
 <p class="when">University of the District of Columbia, September 2026 to present</p>
 
-<p>Physical attacks, including reflected or projected light, can make a camera-based detector miss, mislabel or invent objects. This project asks whether cheap, explainable consistency checks placed around an unchanged detector can flag such attacks, including at night and in poor visibility, without slowing the vehicle's perception.</p>
+<p>Physical attacks, including reflected or projected light, can make a camera-based detector miss, mislabel or invent objects. This project tests whether simple consistency checks around an unchanged detector can flag such attacks, including at night and in poor visibility, without slowing perception.</p>
 
-<ol class="flow" aria-label="Structure of the camera perception project">
-<li><strong>Camera frame</strong><span>attack, glare or clean</span></li>
-<li><strong>Detector</strong><span>left unchanged</span></li>
-<li><strong>Light-cue guard</strong><span>attack, benign or cannot tell</span></li>
-<li><strong>Supervisor</strong><span>may only restrict the vehicle</span></li>
+<p>Structure of the camera perception project:</p>
+<ol>
+<li>Camera frame (attack, glare or clean)</li>
+<li>Detector (left unchanged)</li>
+<li>Light-cue guard (attack, benign or cannot tell)</li>
+<li>Supervisor (may only restrict the vehicle)</li>
 </ol>
 
 <p>The work has three parts:</p>
@@ -58,7 +59,7 @@
 <li>a perception-level simulation of a restrict-only supervisor that caps speed, holds braking and asks the driver to take over when an alarm cannot be trusted.</li>
 </ul>
 
-<p class="callout"><strong>Status:</strong> work in progress. Results so far come from simulation under stated assumptions. Nothing has been tested on real vehicles, and nothing here is peer reviewed. The code and literature catalogs are in a public repository on my <a href="https://github.com/ILKIMAYDAR">GitHub profile</a>.</p>
+<p>Work in progress. Results so far are from simulation. Nothing has been tested on real vehicles or peer reviewed. The code and literature catalogs are in a public repository on my <a href="https://github.com/ILKIMAYDAR">GitHub profile</a>.</p>
 
 <p><a href="publications.html#in-progress">Titles and summaries</a></p>
 
@@ -67,12 +68,13 @@
 
 <p>A hyperspectral image records many narrow spectral bands for every pixel. In my paper, PCA compresses the spectrum, a linear layer embeds it, and a transformer encoder with one block and four attention heads classifies each pixel from its 15 by 15 neighborhood. Self-attention over the neighborhood does not depend on pixel order. The model has fewer than 10,000 trainable parameters.</p>
 
-<ol class="flow" aria-label="Processing steps of the hyperspectral model">
-<li><strong>Patch</strong><span>15 by 15 pixels</span></li>
-<li><strong>PCA</strong><span>20 components per pixel</span></li>
-<li><strong>Linear embedding</strong><span>one token per pixel</span></li>
-<li><strong>Encoder</strong><span>1 block, 4 heads</span></li>
-<li><strong>Class</strong><span>mean pooling, softmax</span></li>
+<p>Processing steps of the hyperspectral model:</p>
+<ol>
+<li>Patch (15 by 15 pixels)</li>
+<li>PCA (20 components per pixel)</li>
+<li>Linear embedding (one token per pixel)</li>
+<li>Encoder (1 block, 4 heads)</li>
+<li>Class (mean pooling, softmax)</li>
 </ol>
 
 <div class="scroll">
@@ -96,21 +98,21 @@
 <h2 id="systems">Security of connected and industrial systems</h2>
 <p class="when">Work in progress</p>
 
-<p>Drones, vehicles, power grids and factories depend on messages, reports and advisories that people and software trust. I study whether the checks on that information do what they claim: message signing for drones, screening of manipulated power grid reports, ranking of industrial vulnerabilities, and prompt-injection filters for AI assistants that read security advisories.</p>
+<p>I study the checks that protect information in drones, vehicles, power grids and factories: message signing for drones, screening of manipulated power grid reports, ranking of industrial vulnerabilities, and prompt-injection filters for AI assistants that read security advisories.</p>
 
 <p><a href="publications.html#in-progress">Titles and summaries</a></p>
 
 <h2 id="data">Data indexing and retrieval</h2>
 <p class="when">Work in progress</p>
 
-<p>Many data objects are regions or histories, not points: a ship between two position reports, a fact that was true for a year, a machine that slowly wears out. I study how to index and search such data exactly and with few page reads, and how to retrieve what was valid at the time in question. Applications are moving objects, the memory of language agents, data center incidents, materials screening and machine maintenance.</p>
+<p>I study disk-based indexes for regions, trajectories and other high-dimensional or time-dependent data, and retrieval of facts that were valid at a given time. Applications are moving objects, the memory of language agents, data center incidents, materials screening and machine maintenance.</p>
 
 <p><a href="publications.html#in-progress">Titles and summaries</a></p>
 
 <h2 id="rare-disease">Rare disease ranking from phenotypes</h2>
 <p class="when">Open source project</p>
 
-<p>Many patients with a rare disease wait years for a diagnosis. Genoarch takes a patient's phenotype terms, compares them with published disease descriptions, and ranks candidate diseases and genes. It also reports how confident the ranking is and flags cases that no known disease explains well. It is a research tool, not a medical device.</p>
+<p>Genoarch takes a patient's phenotype terms, compares them with published disease descriptions, and ranks candidate diseases and genes. It also reports how confident the ranking is and flags cases that no known disease explains well. It is a research tool, not a medical device.</p>
 
 <p>Related manuscripts study how such rankings should be tested when a case's own source paper is part of the reference data, and when a model should abstain.</p>
 
